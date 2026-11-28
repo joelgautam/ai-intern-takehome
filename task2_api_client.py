@@ -20,7 +20,7 @@ def clean_post(post):
     document = {
         "doc_id": post.get("id"),
         "title": title,
-        "body": body,
+        "content": body,
         "word_count": len(body.split())
     }
 
